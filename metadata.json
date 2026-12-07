@@ -1,0 +1,6 @@
+{
+  "name": "tvKOS Studio",
+  "description": "Launcher interativo tvKOS v0.0.1 (fork do tvOS-Launcher v2.3.0) com gerenciador de releases no GitHub, atualizações OTA automáticas, kit de fork Android e roadmap modular.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
